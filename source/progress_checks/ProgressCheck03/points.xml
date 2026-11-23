@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<prefigure xmlns="https://prefigure.org" label="prefig_points" >
+<diagram dimensions="(400,600)" margins="15">
+  <definition>p0=(0,0)</definition>
+  <definition>p1=p0+2*(cos(pi/12),sin(pi/12))</definition>
+  <definition>p2=p0+3*(cos(-pi/12),sin(-pi/12))</definition>
+  
+  <coordinates bbox="(0,-2,3,2)">
+      <line endpoints="(p0,p1)"><m>20\text{m}</m></line>
+      <line endpoints="(p0,p2)"><m>30\text{m}</m></line>
+      <line endpoints="(p1,p2)"/>
+      <angle-marker points="(p2,p0,p1)" radius="90"><m>\pi/6</m></angle-marker>
+
+      <point p="p1"><m>p_{1}</m></point>
+      <point p="p2"><m>p_{2}</m></point>
+      <point p="p0"><m>o</m></point>
+  </coordinates>
+</diagram>
+</prefigure>

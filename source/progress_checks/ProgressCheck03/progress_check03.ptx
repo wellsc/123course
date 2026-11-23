@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet
+        margin="0.5in"
+        bottom="0.75in"
+        xml:id="progress_check_3"
+        xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Progress Check 3</title>
+<page>
+          <exercise workspace="0.3in">
+                          <introduction>
+                                  <p>
+                                          In a video game, the lighting indicates that an object should cast a shadow on a wall. The wall starts at the origin, on the lower left, and makes an angle of <m>18^{\circ}</m> with the horizontal. The object is located at <m>(2,8)</m>, and the lighting is perpendicular to the wall, as indicated in <xref ref="fig_shadow"/>.
+                                  </p>
+                                  <figure xml:id="fig_shadow">
+                                          <caption>An Image of an Object Casting a Shadow in a Wall</caption>
+                                          <image width="50%">
+                                                  <description>
+                                                          <p>
+                                                                  A diagram showing an object casting a shadow on a wall. The wall extends from the lower left, making an angle of eighteen degrees with the horizontal. The object is located at coordinates two comma eight. Light is indicated with vectors coming from the upper left to the wall, making a right angle with the wall.
+                                                          </p>
+                                                  </description>
+                                                  <xi:include href="./shadow.xml"/>
+                                          </image>
+                                  </figure>
+                          </introduction>
+                          <task>
+                                  <statement>
+                                          <p>
+                                                  Find the unit vector from the origin in the direction of the wall.
+                                          </p>
+                                  </statement>
+                          </task>
+                          <task>
+                                  <statement>
+                                          <p>
+                                                  Treat the object as a vector and find its projection onto the wall.
+                                          </p>
+                                  </statement>
+                          </task>
+                          <task>
+                                  <statement>
+                                          <p>
+                                                  Calculate the magnitude of the projection to determine how far along the wall from the origin the shadow lies.
+                                          </p>
+                                  </statement>
+                          </task>
+          </exercise>
+</page>
+<page>
+        <exercise workspace="0.3in">
+                <statement>
+                        <p>
+                                        An object is viewed through a sheet of plexiglass that is two inches thick. Where the light from the object reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line, as shown in <xref ref="fig_plexiglass"/>.
+                        </p>
+                        <figure xml:id="fig_plexiglass">
+                                <caption>A Diagram of Light Refraction through Plexiglass</caption>
+                                <image width="50%">
+                                        <description>
+                                                <p>
+                                                A Diagram representing light refracting through Plexiglass. The plexiglass is represented by two vertical lines with an arrow between them indicating the plexiglass is two inches thick. The light comes from an object on the lower left. Where the light reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line.
+                                                </p>
+                                        </description>
+                                        <xi:include href="./plexiglass.xml" />
+                                </image>
+                        </figure>
+                        <p>
+                                        The index of refraction for air is <m>n_{1}=1.0003</m>, while the index of refraction for plexiglass is <m>n=1.56</m>. How far (vertically) is the object from where it would appear to be?
+                        </p>
+                </statement>
+        </exercise>
+</page>
+<page>
+        <exercise workspace="0.3in">
+                <statement>
+                        <p>
+                                        An observer (indicated by point <m>o</m> in <xref ref="fig_points"/>) is located <m>20\text{m}</m> from one pylon (indicated by <m>p_{1}</m>) and <m>30\text{m}</m> from a second pylon (<m>p_{2}</m>).
+                        </p>
+                        <figure xml:id="fig_points">
+                                <caption>An Observer and Two Pylons</caption>
+                                <image width="50%">
+                                        <description>
+                                                <p>
+                                                        A diagram indicating an observer, marked as o, and two pylons, p1 and p2. The observer is twenty meters from p1 and thirty meters from p2. The angle from p1 to the observer to p2 is pi over six.
+                                                </p>
+                                        </description>
+                                        <xi:include href="./points.xml"/>
+                                </image>
+                        </figure>
+                        <p>
+                                        The observer measures that the angle between the two pylons is <m>\pi/6</m>.  How far apart are the pylons?
+                        </p>
+                </statement>
+        </exercise>
+</page>
+<page>
+        <exercise workspace="0.3in">
+                <introduction>
+                        <p>
+                                        Three people, <m>p_{1}</m>, <m>p_{2}</m>, and <m>p_{3}</m>, are standing so that <m>p_{1}</m> and <m>p_{3}</m> are <m>25\text{m}</m> apart. The angle that person <m>p_{1}</m> sees between the other two is <m>\pi/6</m>, while the angle that person <m>p_{3}</m> sees between the other two is <m>\pi/4</m>, as shown in <xref ref="fig_three_people"/>.
+                        </p>
+                        <figure xml:id="fig_three_people">
+                                <caption>Three People</caption>
+                                <image width="50%">
+                                        <description>
+                                                <p>
+                                                        A diagram representing three people.
+                                                </p>
+                                        </description>
+                                        <xi:include href="./three_people.xml"/>
+                                </image>
+                        </figure>
+                </introduction>
+                <task>
+                        <statement>
+                                <p>
+                                                Find the angle that person <m>p_{2}</m> sees between the other two.
+                                </p>
+                        </statement>
+                </task>
+                <task>
+                        <statement>
+                                <p>
+                                                Find the distance between <m>p_{1}</m> and <m>p_{2}</m>.
+                                </p>
+                        </statement>
+                </task>
+                <task>
+                        <statement>
+                                <p>
+                                                Find the distance between <m>p_{2}</m> and <m>p_{3}</m>.
+                                </p>
+                        </statement>
+                </task>
+        </exercise>
+</page>
+<page>
+        <exercise workspace="0.3in">
+                  <introduction>
+                          <p>
+                                  Recall the following information about the London Eye, a cantilevered observation wheel that stands on the South Bank of the Thames in London, England. 
+                          </p>
+                                  <p>
+                                          <ul>
+                                                  <li>
+                                                          The London Eye has 32 passenger <q>pods</q>, numbered 1<ndash/>12, 14<ndash/>33, skipping <q>unlucky</q> 13.
+                                                  </li>
+                                                  <li>
+                                                          The London Eye has a diameter of <m>135</m><nbsp/>meters.
+                                                  </li>
+                                                  <li>
+                                                                  The London Eye rotates so that the speed with which the pods move around the Eye is <m>26\text{cm}/\text{s}</m>.
+                                                  </li>
+                                          </ul>
+                          </p>
+                  </introduction>
+                <task>
+                        <task>
+                        <statement>
+                                <p>
+                                        What is the angular velocity of the London Eye in radians per second?
+                                </p>
+                        </statement>
+                        </task>
+                        <task>
+                        <statement>
+                                <p>
+                                        What is the angular velocity of the London Eye in revolutions per minute (rpm)?
+                                </p>
+                        </statement>
+                        <hint>
+                                <p>
+                                                Recall that one revolution is <m>2\pi</m> radians.
+                                </p>
+                        </hint>
+                        </task>
+                </task>
+                <task>
+                        <statement>
+                                <p>
+                                                If the London Eye were modified so that its angular velocity was <m>0.00175</m> radians per second, what would its linear velocity be?
+                                </p>
+                        </statement>
+                </task>
+        </exercise>
+</page>
+</worksheet>

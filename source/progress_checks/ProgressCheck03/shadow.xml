@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<prefigure xmlns="https://prefigure.org" label="prefig_shadow" >
+<diagram dimensions="(600,600)" margins="15">
+  <definition>wall_angle=18</definition>
+  <definition>u_wall=(cos(wall_angle*pi/180),sin(wall_angle*pi/180))</definition>
+  
+  <definition>u_perp=(u_wall[1],-u_wall[0])</definition>
+  <definition>object=(2,8)</definition>
+  
+  <coordinates bbox="(0,0,12,12)">
+    <definition>wall=((0,0),12*u_wall)</definition>
+    <definition>light=(object,object+8*u_perp)</definition>
+    <definition>shadow = intersect((wall,light))</definition>
+    <line endpoints="wall" infinite="yes"/>
+    <line endpoints="((0,0),(1,0))"
+          dash="4 4"
+          opacity="0.5"
+          infinite="yes" />
+    <angle-marker points="((1,0),(0,0),u_wall)"
+          radius="100" >
+          <m>${wall_angle}^{\circ}</m>
+    </angle-marker>
+    <angle-marker points="(12*u_wall,shadow+2*u_wall,object+2*u_wall)" radius="30"/>
+    <!-- <line endpoints="(object,shadow)" dash="4 4"/> -->
+    <vector v="shadow-object" tail="object-u_wall" dash="4 4" />
+    <vector v="shadow-object" tail="object" dash="4 4" />
+    <vector v="shadow-object" tail="object+u_wall" dash="4 4" />
+    <vector v="shadow-object" tail="object+2*u_wall" dash="4 4" />
+    <label anchor="object+(shadow-object)/2+2.5*u_wall" >light</label>
+    
+    <point p="object" size="8" alignment="n"><m>(${object[0]},${object[1]})</m></point>
+    <point p="shadow" fill="black" size="8" alignment="se">shadow</point>
+  </coordinates>
+
+  
+</diagram>
+</prefigure>
