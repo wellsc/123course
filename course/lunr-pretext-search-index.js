@@ -1990,6 +1990,60 @@ var ptx_lunr_docs = [
   "body": "  An object with a weight of is suspended from two wires mounted to the ceiling at points, and , that are apart, as shown in . As the object is not moving, the forces acting on it must be balanced. That is, the forces must add up to give the zero vector, .  The forces acting on the object are gravity, which exerts a downward force of and the force along each wire, labeled as and in the figure.   An Object Suspended by Two Wires   Diagram showing an object suspended from two wires, each of length 50 centimeters with their mounts place 80 centimeters apart. Force from gravity, Fg, is shown as a vector in angle brackets with coordinates 0 and -120 N.    M=(0,0)  mount1=(-40,0)  mount2=(40,0)  object=(0,-30)  Fg=(0,-120)  V1=object-mount1  V2=object-mount2  F1=-(V1@Fg)\/(V1@V1)*V1  F2=-(V2@Fg)\/(V2@V2)*V2   80\\text{cm}  50\\text{cm}  50\\text{cm}     \\vec{F}_{g}=\\left\\langle ${Fg[0]},${Fg[1]}\\text{N} \\right\\rangle    \\vec{F}_{1}    \\vec{F}_{2}    L  R           Find the distance, , from the object to the ceiling directly above it.    Give the label to the point halfway between and , and call the center of the object . What do you know about ?    Using the Pythagorean theorem, we know that , so . Thus, the distance is .      In this part, we will find the unit vector, , in the direction of the left wire.     Represent the left wire with a vector, .    One way to do this is to think of the center of the object as the origin and find the vector that points to the left mount point.    If we let the tail of the vector be the center of the object and the head be at , then .      Calculate the magnitude of and call it . That is, .           Scale by the reciprocal of its magnitude to obtain the unit vector in its direction, which we will call .            In this part, we will find the unit vector, , in the direction of the right wire.     Represent the right wire with a vector, .    One way to do this is to think of the center of the object as the origin and find the vector that points to the right mount point.    If we let the tail of the vector be the center of the object and the head be at , then .      Calculate the magnitude of and call it . That is, .           Scale by the reciprocal of its magnitude to obtain the unit vector in its direction, which we will call .            Because of symmetry, we know that the magnitudes of the forces along the two wires must be the same. Let the magnitude of the force along each wire be given by . Then and .  Find the value of so that .    We have so we must have , which means that .    "
 },
 {
+  "id": "progress_check_3",
+  "level": "1",
+  "url": "progress_check_3.html",
+  "type": "Worksheet",
+  "number": "5.3",
+  "title": "Progress Check 3",
+  "body": " Progress Check 3     In a video game, the lighting indicates that an object should cast a shadow on a wall. The wall starts at the origin, on the lower left, and makes an angle of with the horizontal. The object is located at , and the lighting is perpendicular to the wall, as indicated in .   An Image of an Object Casting a Shadow in a Wall    A diagram showing an object casting a shadow on a wall. The wall extends from the lower left, making an angle of eighteen degrees with the horizontal. The object is located at coordinates two comma eight. Light is indicated with vectors coming from the upper left to the wall, making a right angle with the wall.     wall_angle=18  u_wall=(cos(wall_angle*pi\/180),sin(wall_angle*pi\/180))  u_perp=(u_wall[1],-u_wall[0])  object=(2,8)   wall=((0,0),12*u_wall)  light=(object,object+8*u_perp)  shadow = intersect((wall,light))     ${wall_angle}^{\\circ}         light  (${object[0]},${object[1]})  shadow          Find the unit vector from the origin in the direction of the wall.      Treat the object as a vector and find its projection onto the wall.      Calculate the magnitude of the projection to determine how far along the wall from the origin the shadow lies.         An object is viewed through a sheet of plexiglass that is two inches thick. Where the light from the object reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line, as shown in .   A Diagram of Light Refraction through Plexiglass    A Diagram representing light refracting through Plexiglass. The plexiglass is represented by two vertical lines with an arrow between them indicating the plexiglass is two inches thick. The light comes from an object on the lower left. Where the light reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line.     a0=pi\/9  n=1.56  a1=asin(sin(a0)\/n)  L=(0,0)  R=(2,0)      2\\text{in}      20^{\\circ}  object  observer       The index of refraction for air is , while the index of refraction for plexiglass is . How far (vertically) is the object from where it would appear to be?        An observer (indicated by point in ) is located from one pylon (indicated by ) and from a second pylon ( ).   An Observer and Two Pylons    A diagram indicating an observer, marked as o, and two pylons, p1 and p2. The observer is twenty meters from p1 and thirty meters from p2. The angle from p1 to the observer to p2 is pi over six.     p0=(0,0)  p1=p0+2*(cos(pi\/12),sin(pi\/12))  p2=p0+3*(cos(-pi\/12),sin(-pi\/12))   20\\text{m}  30\\text{m}   \\pi\/6  p_{1}  p_{2}  o       The observer measures that the angle between the two pylons is . How far apart are the pylons?        Three people, , , and , are standing so that and are apart. The angle that person sees between the other two is , while the angle that person sees between the other two is , as shown in .   Three People    A diagram representing three people.     p0=(0,0)  p1=p0+2.5*(1,0)  s=50\/(1+sqrt(3))  t=2.5*sqrt(6)\/(1+sqrt(3))  p2=p0+t*(sqrt(2)\/2,sqrt(2)\/2)   25\\text{m}    \\pi\/4  \\pi\/3  p_{1}  p_{2}  p_{3}          Find the angle that person sees between the other two.      Find the distance between and .      Find the distance between and .         Recall the following information about the London Eye, a cantilevered observation wheel that stands on the South Bank of the Thames in London, England.    The London Eye has 32 passenger pods , numbered 1 12, 14 33, skipping unlucky 13.  The London Eye has a diameter of meters.  The London Eye rotates so that the speed with which the pods move around the Eye is .        What is the angular velocity of the London Eye in radians per second?      What is the angular velocity of the London Eye in revolutions per minute (rpm)?    Recall that one revolution is radians.       If the London Eye were modified so that its angular velocity was radians per second, what would its linear velocity be?      "
+},
+{
+  "id": "progress_check_3-2-1",
+  "level": "2",
+  "url": "progress_check_3.html#progress_check_3-2-1",
+  "type": "Worksheet Exercise",
+  "number": "5.3.1",
+  "title": "",
+  "body": "  In a video game, the lighting indicates that an object should cast a shadow on a wall. The wall starts at the origin, on the lower left, and makes an angle of with the horizontal. The object is located at , and the lighting is perpendicular to the wall, as indicated in .   An Image of an Object Casting a Shadow in a Wall    A diagram showing an object casting a shadow on a wall. The wall extends from the lower left, making an angle of eighteen degrees with the horizontal. The object is located at coordinates two comma eight. Light is indicated with vectors coming from the upper left to the wall, making a right angle with the wall.     wall_angle=18  u_wall=(cos(wall_angle*pi\/180),sin(wall_angle*pi\/180))  u_perp=(u_wall[1],-u_wall[0])  object=(2,8)   wall=((0,0),12*u_wall)  light=(object,object+8*u_perp)  shadow = intersect((wall,light))     ${wall_angle}^{\\circ}         light  (${object[0]},${object[1]})  shadow          Find the unit vector from the origin in the direction of the wall.      Treat the object as a vector and find its projection onto the wall.      Calculate the magnitude of the projection to determine how far along the wall from the origin the shadow lies.    "
+},
+{
+  "id": "progress_check_3-3-1",
+  "level": "2",
+  "url": "progress_check_3.html#progress_check_3-3-1",
+  "type": "Worksheet Exercise",
+  "number": "5.3.2",
+  "title": "",
+  "body": "  An object is viewed through a sheet of plexiglass that is two inches thick. Where the light from the object reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line, as shown in .   A Diagram of Light Refraction through Plexiglass    A Diagram representing light refracting through Plexiglass. The plexiglass is represented by two vertical lines with an arrow between them indicating the plexiglass is two inches thick. The light comes from an object on the lower left. Where the light reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line.     a0=pi\/9  n=1.56  a1=asin(sin(a0)\/n)  L=(0,0)  R=(2,0)      2\\text{in}      20^{\\circ}  object  observer       The index of refraction for air is , while the index of refraction for plexiglass is . How far (vertically) is the object from where it would appear to be?   "
+},
+{
+  "id": "progress_check_3-4-1",
+  "level": "2",
+  "url": "progress_check_3.html#progress_check_3-4-1",
+  "type": "Worksheet Exercise",
+  "number": "5.3.3",
+  "title": "",
+  "body": "  An observer (indicated by point in ) is located from one pylon (indicated by ) and from a second pylon ( ).   An Observer and Two Pylons    A diagram indicating an observer, marked as o, and two pylons, p1 and p2. The observer is twenty meters from p1 and thirty meters from p2. The angle from p1 to the observer to p2 is pi over six.     p0=(0,0)  p1=p0+2*(cos(pi\/12),sin(pi\/12))  p2=p0+3*(cos(-pi\/12),sin(-pi\/12))   20\\text{m}  30\\text{m}   \\pi\/6  p_{1}  p_{2}  o       The observer measures that the angle between the two pylons is . How far apart are the pylons?   "
+},
+{
+  "id": "progress_check_3-5-1",
+  "level": "2",
+  "url": "progress_check_3.html#progress_check_3-5-1",
+  "type": "Worksheet Exercise",
+  "number": "5.3.4",
+  "title": "",
+  "body": "  Three people, , , and , are standing so that and are apart. The angle that person sees between the other two is , while the angle that person sees between the other two is , as shown in .   Three People    A diagram representing three people.     p0=(0,0)  p1=p0+2.5*(1,0)  s=50\/(1+sqrt(3))  t=2.5*sqrt(6)\/(1+sqrt(3))  p2=p0+t*(sqrt(2)\/2,sqrt(2)\/2)   25\\text{m}    \\pi\/4  \\pi\/3  p_{1}  p_{2}  p_{3}          Find the angle that person sees between the other two.      Find the distance between and .      Find the distance between and .    "
+},
+{
+  "id": "progress_check_3-6-1",
+  "level": "2",
+  "url": "progress_check_3.html#progress_check_3-6-1",
+  "type": "Worksheet Exercise",
+  "number": "5.3.5",
+  "title": "",
+  "body": "  Recall the following information about the London Eye, a cantilevered observation wheel that stands on the South Bank of the Thames in London, England.    The London Eye has 32 passenger pods , numbered 1 12, 14 33, skipping unlucky 13.  The London Eye has a diameter of meters.  The London Eye rotates so that the speed with which the pods move around the Eye is .        What is the angular velocity of the London Eye in radians per second?      What is the angular velocity of the London Eye in revolutions per minute (rpm)?    Recall that one revolution is radians.       If the London Eye were modified so that its angular velocity was radians per second, what would its linear velocity be?    "
+},
+{
   "id": "handouts-2",
   "level": "1",
   "url": "handouts-2.html",
