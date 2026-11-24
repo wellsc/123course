@@ -157,7 +157,7 @@
         <exercise workspace="0.3in">
                 <introduction>
                         <p>
-                                        Three people, <m>p_{1}</m>, <m>p_{2}</m>, and <m>p_{3}</m>, are standing so that <m>p_{1}</m> and <m>p_{3}</m> are <m>25\text{m}</m> apart. The angle that person <m>p_{1}</m> sees between the other two is <m>\pi/6</m>, while the angle that person <m>p_{3}</m> sees between the other two is <m>\pi/4</m>, as shown in <xref ref="fig_three_people"/>.
+                                        Three people, <m>p_{1}</m>, <m>p_{2}</m>, and <m>p_{3}</m>, are standing so that <m>p_{1}</m> and <m>p_{3}</m> are <m>25\text{m}</m> apart. The angle that person <m>p_{1}</m> sees between the other two is <m>\pi/3</m>, while the angle that person <m>p_{3}</m> sees between the other two is <m>\pi/4</m>, as shown in <xref ref="fig_three_people"/>.
                         </p>
                         <figure xml:id="fig_three_people">
                                 <caption>Three People</caption>
@@ -238,7 +238,7 @@
                         </statement>
                         <answer>
                                 <p>
-                                                Approximately <m>0.0019259254\text{ rad}/\text{s}</m>.
+                                                Approximately <m>0.0038518519\text{ rad}/\text{s}</m>.
                                 </p>
                         </answer>
                         </task>
@@ -255,7 +255,7 @@
                         </hint>
                         <answer>
                                 <p>
-                                                Approximately <m>0.01839\text{ rpm}</m>.
+                                                Approximately <m>0.03678\text{ rpm}</m>.
                                 </p>
                         </answer>
                         </task>
@@ -268,7 +268,7 @@
                         </statement>
                         <answer>
                                 <p>
-                                                Approximately <m>0.23625\text{m}/\text{s}</m>.
+                                                Approximately <m>0.118125\text{m}/\text{s}</m>.
                                 </p>
                         </answer>
                 </task>
