@@ -30,6 +30,22 @@
                                                   Find the unit vector from the origin in the direction of the wall.
                                           </p>
                                   </statement>
+                                  <answer>
+                                          <p>
+                                                  <md>
+                                                          <mrow>
+                                                                  \vec{u}
+                                                                          &amp;=\begin{bmatrix}\cos\left(18^{\circ}\right)\\ \sin\left(18^{\circ}\right)\end{bmatrix}
+                                                          </mrow>
+                                                          <mrow>
+                                                                          &amp;=\begin{bmatrix}\cos\left(\frac{\pi}{10}\right)\\ \sin\left(\frac{\pi}{10}\right)\end{bmatrix}
+                                                          </mrow>
+                                                          <mrow>
+                                                                          &amp;\approx \begin{bmatrix}0.9510565163\\ 0.3090169944\end{bmatrix}
+                                                          </mrow>
+                                                  </md>
+                                          </p>
+                                  </answer>
                           </task>
                           <task>
                                   <statement>
@@ -37,6 +53,24 @@
                                                   Treat the object as a vector and find its projection onto the wall.
                                           </p>
                                   </statement>
+                                  <answer>
+                                          <p> Let <m>\vec{v}=\Avec{2,8}</m> and <m>\vec{u}</m> be the vector from the previous part. Then if <m>\vec{p}</m> is the projection,
+                                                  <md>
+                                                          <mrow>
+                                                                  \vec{p}
+                                                                  &amp;=
+                                                                  \proj_{\vec{u}}\left(\vec{v}\right)
+                                                          </mrow>
+                                                          <mrow>
+                                                                  &amp;\approx
+                                                                  \begin{bmatrix}
+                                                                  4.160158004 \\
+                                                                  1.351717275
+                                                                  \end{bmatrix}
+                                                          </mrow>
+                                                  </md>
+                                          </p>
+                                  </answer>
                           </task>
                           <task>
                                   <statement>
@@ -44,6 +78,11 @@
                                                   Calculate the magnitude of the projection to determine how far along the wall from the origin the shadow lies.
                                           </p>
                                   </statement>
+                                  <answer>
+                                          <p>
+                                                  <m>\Abs{\vec{p}}\approx 4.374248988</m>.
+                                          </p>
+                                  </answer>
                           </task>
           </exercise>
 </page>
@@ -68,6 +107,22 @@
                                         The index of refraction for air is <m>n_{1}=1.0003</m>, while the index of refraction for plexiglass is <m>n=1.56</m>. How far (vertically) is the object from where it would appear to be?
                         </p>
                 </statement>
+                <answer>
+                        <p>
+                                        Let <m>\theta</m> be the angle of refraction where the light enters the plexiglass, and let <m>x</m> be the (vertical) distance the image of the object is displaced from the object, as shown below.
+                        </p>
+                        <image width="25%">
+                                        <description>
+                                                <p>
+                                                                A Diagram representing light refracting through Plexiglass. The plexiglass is represented by two vertical lines with an arrow between them indicating the plexiglass is two inches thick. The light comes from an object on the lower left. Where the light reaches the plexiglass, it makes an angle of twenty degrees with the (horizontal) normal line. The angle of refraction where the light enters the plexiglass is labeled <m>\theta</m> and the vertical displacement of the image of the object is labeled <m>x</m>.
+                                                </p>
+                                        </description>
+                                        <xi:include href="./plexiglass_ans.xml" />
+                        </image>
+                        <p>
+                                Then <m>x=2\tan(\theta)\approx 0.4043110588</m>in.
+                        </p>
+                </answer>
         </exercise>
 </page>
 <page>
@@ -91,6 +146,11 @@
                                         The observer measures that the angle between the two pylons is <m>\pi/6</m>.  How far apart are the pylons?
                         </p>
                 </statement>
+                <answer>
+                        <p>
+                                        The distance from <m>p_{1}</m> to <m>p_{2}</m> is approximately <m>16.14835953\text{m}</m>.
+                        </p>
+                </answer>
         </exercise>
 </page>
 <page>
@@ -117,6 +177,11 @@
                                                 Find the angle that person <m>p_{2}</m> sees between the other two.
                                 </p>
                         </statement>
+                        <answer>
+                                <p>
+                                        <m>\frac{5\pi}{12}</m>
+                                </p>
+                        </answer>
                 </task>
                 <task>
                         <statement>
@@ -124,6 +189,11 @@
                                                 Find the distance between <m>p_{1}</m> and <m>p_{2}</m>.
                                 </p>
                         </statement>
+                        <answer>
+                                <p>
+                                                Approximately <m>18.30127019\text{m}</m>.
+                                </p>
+                        </answer>
                 </task>
                 <task>
                         <statement>
@@ -131,6 +201,11 @@
                                                 Find the distance between <m>p_{2}</m> and <m>p_{3}</m>.
                                 </p>
                         </statement>
+                        <answer>
+                                <p>
+                                                Approximately <m>22.4143868\text{m}</m>.
+                                </p>
+                        </answer>
                 </task>
         </exercise>
 </page>
@@ -161,6 +236,11 @@
                                         What is the angular velocity of the London Eye in radians per second?
                                 </p>
                         </statement>
+                        <answer>
+                                <p>
+                                                Approximately <m>0.0019259254\text{ rad}/\text{s}</m>.
+                                </p>
+                        </answer>
                         </task>
                         <task>
                         <statement>
@@ -173,6 +253,11 @@
                                                 Recall that one revolution is <m>2\pi</m> radians.
                                 </p>
                         </hint>
+                        <answer>
+                                <p>
+                                                Approximately <m>0.01839\text{ rpm}</m>.
+                                </p>
+                        </answer>
                         </task>
                 </task>
                 <task>
@@ -181,6 +266,11 @@
                                                 If the London Eye were modified so that its angular velocity was <m>0.00175</m> radians per second, what would its linear velocity be?
                                 </p>
                         </statement>
+                        <answer>
+                                <p>
+                                                Approximately <m>0.23625\text{m}/\text{s}</m>.
+                                </p>
+                        </answer>
                 </task>
         </exercise>
 </page>
