@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <worksheet  xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="wksht_inscribed_rect_problem">
-        <title>The Problem</title>
+        <title>Maximizing Area of a Rectangle in a Semi-Circle</title>
                         <figure xml:id='fig_inscribed_rect'>
                                 <caption>A Rectangle Inscribed in a Semi-circle</caption>
                                 <image width='50%'>
