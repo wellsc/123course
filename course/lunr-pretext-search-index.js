@@ -1918,6 +1918,60 @@ var ptx_lunr_docs = [
   "body": " A Harder Problem   A train is travelling (due east) at a speed of . An observer is following the front of the train with a camera from a spot m south of the railway.  We want to find the rate at which the camera is turning when the front of the train is at an angle of radians to the right of the nearest point.  We will now apply Polya's four steps for problem solving, and begin by drawing a picture.   A Train and a Camera    A diagram representing a train being followed by a camera.     C=(0,0)  T=(0,5)  L=(-3.5,5)  R=(3.5,5)  theta=pi\/6  u=(cos(-theta),sin(-theta))  cab_lr=(5*tan(theta),5)  cablength=0.6  cabheight=0.2  cab_ll=cab_lr-(cablength,0)  cab_ul=cab_ll+(0,cabheight)  cab_window=cab_ul+(cablength-cabheight,0)        50\\text{m}   \\frac{\\pi}{6}  camera                  15.6\\text{m}\/\\text{s}  \\vec{v}_{T}           Understand the Problem   The difficulties with this problem are that the distance to the train is not given, and the train's velocity is not perpendicular to the line of sight, and so is not tangent to the rotation. First, we label the distance to the train as . This is the radius of gyration . Then, we draw part of the circle of radius (centered at the camera) that goes through the front of the train.  Next, we draw the line that is tangent to the circle at the point where the front of the train is. We label this line .  We draw a vector, , representing the train's velocity, and we draw the projection of onto the tangent line, , and the component that is perpendicular to the tangent line (and thus parallel to the line of sight), .  If we know the distance , and the tangential velocity, , our problem is the same as with different numbers.     Make a Plan   Our plan is as follows:  Calculate the distance from the camera to the front of the train.  Find a unit vector that points in the direction from the camera to the train. We will call it .  Use the fact that the tangent line is perpendicular to the line of sight (from the camera to the train) to find a unit vector that points in the direction of the tangent line. Call this .  Find the projection of the velocity vector onto . This will be .  Use the radius of gyration and the magnitude of to find the angular velocity.       Carry Out the Plan         Calculate the distance from the camera to the front of the train.      Find a unit vector, , that points in the direction from the camera to the train.      Use the fact that the tangent line is perpendicular to the line of sight (from the camera to the train) to find a unit vector, , that points in the direction of the tangent line. Call this .      Find the projection, , of the velocity vector onto .      Use the radius of gyration and the magnitude of to find the angular velocity.         Look Back   What tools did we need to solve this problem?  Can you think of other situations where you might need to calculate angular velocity?  What is the ratio of the angular velocity in this problem to the angular velocity in ?  What would change if we had an angle different from ? Can you solve the problem for an unspecified angle, ? What would the ratio of the angular velocity in that problem be to the angular velocity in ?  How would the problem change if we were given the angular velocity and asked to find the (linear) velocity of the train?      "
 },
 {
+  "id": "wksht_inscribed_rect_problem",
+  "level": "1",
+  "url": "wksht_inscribed_rect_problem.html",
+  "type": "Worksheet",
+  "number": "4.19",
+  "title": "The Problem",
+  "body": " The Problem   A Rectangle Inscribed in a Semi-circle   A Rectangle Inscribed in a Semi-circle or radius ten    f(x)=sqrt(100-x^2)  a = 6.85  pt=(a,f(a))  C=(0,0)      10\\text{cm}  \\theta   (10\\cos(\\theta),10\\sin(\\theta))         A rectangle, labeled , is to be drawn inside a semi-circle (whose center is labeled ) so that two of its corners ( and ) are on the diameter of the semi-circle and the other two points ( and ) are on the semi-circle, as shown in . The semi-circle has radius cm, and angle has measure .  Our goal is to find the value for the angle that will result in the rectangle with the largest possible area for the given semi-circle.  Follow the problem solving steps for this problem:  Understand the Problem  Make a Plan  Carry Out the Plan  Look Back     Understand the Problem   The value of the radius is fixed, but we can choose the value of . That means that is our decision variable . We will eventually need to find an expression for the area of the rectangle in terms of (and the radius) where we know how to choose to make the area as large as possible.  We know that we need one point of the rectangle on the right half of the semi-circle, and it needs to be above the diameter so that we actually have a rectangle. So we know that . (If we had either or we would just have a segment, not a rectangle.)     Make a Plan    We need the formula for the area of a rectangle.      We need to be able to calculate the intermediate quantities we need for the area. That means we need to know how they are related to the radius and .      Once we have a formula, it may not be obvious how to make it a maximum. We may need to use identities, relationship, and properties of trigonometry to turn it into something that we know how to make as large as possible.      Carry Out the Plan    Write the formula for the area of a rectangle.      Find segments whose length you can calculate using trigonometry, and express the width and height of the rectangle in terms of those lengths. What is the height in terms of the radius and ? What is the width in terms of the radius and ?      Use a trigonometric identity to show that the area of the rectangle is given by .      What input to the sine function will make it as large as possible?      What value of will make as large as possible?      What is the area of the largest possible rectangle?      Look Back    Was the rectangle tall and narrow, short and wide, or a square? Is that surprising to you?      How would the problem change if the radius was cm? What if the radius was cm?      How would the problem change if the radius was an unspecified (but fixed) length ?      What other polygonal shapes might we inscribe in a semi-circle to find a similar problem? (Note that saying a figure is inscribed in the semi-circle means that one or two points are on the diameter and all of the rest of the points lie on the semi-circle.)     "
+},
+{
+  "id": "fig_inscribed_rect",
+  "level": "2",
+  "url": "wksht_inscribed_rect_problem.html#fig_inscribed_rect",
+  "type": "Figure",
+  "number": "101",
+  "title": "",
+  "body": " A Rectangle Inscribed in a Semi-circle   A Rectangle Inscribed in a Semi-circle or radius ten    f(x)=sqrt(100-x^2)  a = 6.85  pt=(a,f(a))  C=(0,0)      10\\text{cm}  \\theta   (10\\cos(\\theta),10\\sin(\\theta))        "
+},
+{
+  "id": "exer_understand",
+  "level": "2",
+  "url": "wksht_inscribed_rect_problem.html#exer_understand",
+  "type": "Worksheet Exercise",
+  "number": "4.19.1",
+  "title": "Understand the Problem.",
+  "body": " Understand the Problem   The value of the radius is fixed, but we can choose the value of . That means that is our decision variable . We will eventually need to find an expression for the area of the rectangle in terms of (and the radius) where we know how to choose to make the area as large as possible.  We know that we need one point of the rectangle on the right half of the semi-circle, and it needs to be above the diameter so that we actually have a rectangle. So we know that . (If we had either or we would just have a segment, not a rectangle.)   "
+},
+{
+  "id": "exer_make_a_plan",
+  "level": "2",
+  "url": "wksht_inscribed_rect_problem.html#exer_make_a_plan",
+  "type": "Worksheet Exercise",
+  "number": "4.19.2",
+  "title": "Make a Plan.",
+  "body": " Make a Plan    We need the formula for the area of a rectangle.      We need to be able to calculate the intermediate quantities we need for the area. That means we need to know how they are related to the radius and .      Once we have a formula, it may not be obvious how to make it a maximum. We may need to use identities, relationship, and properties of trigonometry to turn it into something that we know how to make as large as possible.    "
+},
+{
+  "id": "exer_carry_out",
+  "level": "2",
+  "url": "wksht_inscribed_rect_problem.html#exer_carry_out",
+  "type": "Worksheet Exercise",
+  "number": "4.19.3",
+  "title": "Carry Out the Plan.",
+  "body": " Carry Out the Plan    Write the formula for the area of a rectangle.      Find segments whose length you can calculate using trigonometry, and express the width and height of the rectangle in terms of those lengths. What is the height in terms of the radius and ? What is the width in terms of the radius and ?      Use a trigonometric identity to show that the area of the rectangle is given by .      What input to the sine function will make it as large as possible?      What value of will make as large as possible?      What is the area of the largest possible rectangle?    "
+},
+{
+  "id": "exer_look_back",
+  "level": "2",
+  "url": "wksht_inscribed_rect_problem.html#exer_look_back",
+  "type": "Worksheet Exercise",
+  "number": "4.19.4",
+  "title": "Look Back.",
+  "body": " Look Back    Was the rectangle tall and narrow, short and wide, or a square? Is that surprising to you?      How would the problem change if the radius was cm? What if the radius was cm?      How would the problem change if the radius was an unspecified (but fixed) length ?      What other polygonal shapes might we inscribe in a semi-circle to find a similar problem? (Note that saying a figure is inscribed in the semi-circle means that one or two points are on the diameter and all of the rest of the points lie on the semi-circle.)    "
+},
+{
   "id": "progress_check_1",
   "level": "1",
   "url": "progress_check_1.html",
