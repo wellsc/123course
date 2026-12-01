@@ -58,6 +58,7 @@
       <xi:include href='./activities/HoursOfDaylight/HoursOfDaylight.ptx'/>
       <xi:include href='./activities/Snell/Snell.ptx'/>
       <xi:include href='./activities/AngularVelocity/AngularVelocity.ptx'/>
+      <xi:include href='./activities/InscribedRectangle/InscribedRectangle.ptx'/>
     </chapter>
 
     <chapter xml:id="progress_checks">

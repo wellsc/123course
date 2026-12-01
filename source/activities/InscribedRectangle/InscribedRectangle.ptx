@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<worksheet  xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="wksht_inscribed_rect_problem">
+        <title>The Problem</title>
+                        <figure xml:id='fig_inscribed_rect'>
+                                <caption>A Rectangle Inscribed in a Semi-circle</caption>
+                                <image width='50%'>
+                                        <description><p>A Rectangle Inscribed in a Semi-circle or radius ten</p></description>
+                                        <xi:include href="./inscribed_rect.xml" />
+                                </image>
+                        </figure>
+                        <p>
+                                        A rectangle, labeled <m>\square{}ABCD</m>, is to be drawn inside a semi-circle (whose center is labeled <m>O</m>) so that two of its corners (<m>A</m> and <m>D</m>) are on the diameter of the semi-circle and the other two points (<m>B</m> and <m>C</m>) are on the semi-circle, as shown in <xref ref='fig_inscribed_rect'/>. The semi-circle has radius <m>10</m>cm, and angle <m>\angle{}AOB</m> has measure <m>\theta</m>.
+                        </p>
+                        <p>
+                                        Our goal is to find the value for the angle <m>\theta</m> that will result in the rectangle with the largest possible area for the given semi-circle.
+                        </p>
+                                        <p>
+                                                Follow the problem solving steps for this problem:
+                                                <ul>
+                                                        <li>Understand the Problem</li>
+                                                        <li>Make a Plan</li>
+                                                        <li>Carry Out the Plan</li>
+                                                        <li>Look Back</li>
+                                                </ul>
+                                        </p>
+                                <exercise xml:id='exer_understand'>
+                                        <title>
+                                                Understand the Problem
+                                        </title>
+                                                <statement>
+                                                        <p>
+                                                                The value of the radius is fixed, but we can choose the value of <m>\theta</m>. That means that <m>\theta</m> is our <term>decision variable</term>. We will eventually need to find an expression for the area of the rectangle in terms of <m>\theta</m> (and the radius) where we know how to choose <m>\theta</m> to make the area as large as possible.
+                                                        </p>
+                                                        <p>
+                                                                        We know that we need one point of the rectangle on the right half of the semi-circle, and it needs to be above the diameter so that we actually have a rectangle. So we know that <m>0\lt\theta\lt\frac{\pi}{2}</m>. (If we had either <m>\theta=0</m> or <m>\theta=\frac{\pi}{2}</m> we would just have a segment, not a rectangle.) 
+                                                        </p>
+                                                </statement>
+                                </exercise>
+                                <exercise xml:id='exer_make_a_plan'>
+                                        <title>Make a Plan</title>
+                                        <task>
+                                        <statement>
+                                                <p>
+                                                        We need the formula for the area of a rectangle.
+                                                </p>
+                                        </statement>
+                                        </task>
+                                        <task>
+                                        <statement>
+                                                <p>
+                                                        We need to be able to calculate the intermediate quantities we need for the area. That means we need to know how they are related to the radius and <m>\theta</m>.
+                                                </p>
+                                        </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                <p>
+                                                        Once we have a formula, it may not be obvious how to make it a maximum. We may need to use identities, relationship, and properties of trigonometry to turn it into something that we know how to make as large as possible.
+                                                </p>
+                                                </statement>
+                                        </task>
+                                </exercise>
+                                <exercise xml:id='exer_carry_out'>
+                                        <title>Carry Out the Plan</title>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                Write the formula for the area of a rectangle.
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        Find segments whose length you can calculate using trigonometry, and express the width and height of the rectangle in terms of those lengths. What is the height in terms of the radius  and <m>\theta</m>? What is the width in terms of the radius  and <m>\theta</m>?
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        Use a trigonometric identity to show that the area of the rectangle is given by <m>A=100\sin\left(2\theta\right)</m>.
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        What input to the sine function will make it as large as possible?
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        What value of <m>\theta</m> will make <m>A=100\sin\left(2\theta\right)</m> as large as possible?
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        What is the area of the largest possible rectangle?
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                </exercise>
+                                <exercise xml:id='exer_look_back'>
+                                        <title>Look Back</title>
+                                        <task>
+                                        <statement>
+                                                <p>
+                                                                Was the rectangle tall and narrow, short and wide, or a square? Is that surprising to you?
+                                                </p>
+                                        </statement>
+                                        </task>
+                                        <task>
+                                        <statement>
+                                                <p>
+                                                                How would the problem change if the radius was <m>20</m>cm? What if the radius was <m>5</m>cm?
+                                                </p>
+                                        </statement>
+                                        </task>
+                                        <task>
+                                        <statement>
+                                                <p>
+                                                                How would the problem change if the radius was  an unspecified (but fixed) length <m>r</m>?
+                                                </p>
+                                        </statement>
+                                        </task>
+                                        <task>
+                                                <statement>
+                                                        <p>
+                                                                        What other polygonal shapes might we inscribe in a semi-circle to find a similar problem? (Note that saying a figure is <q>inscribed</q> in the semi-circle means that one or two points are on the diameter and all of the rest of the points lie on the semi-circle.)
+                                                        </p>
+                                                </statement>
+                                        </task>
+                                </exercise>
+</worksheet>

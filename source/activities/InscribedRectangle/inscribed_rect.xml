@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<prefigure xmlns="https://prefigure.org" label="prefig_inscr_rect" >
+<diagram dimensions="(800,400)" margins="25">
+  <definition>f(x)=sqrt(100-x^2)</definition>
+  <definition>a = 6.85</definition>
+  <definition>pt=(a,f(a))</definition>
+  <definition>C=(0,0)</definition>
+  <coordinates bbox="(-11,-0.5,11,10.5)">
+    <arc center="C" radius="10" range="(0,180)" stroke="blue" />
+    <line endpoints="((-10,0),(10,0))" />
+    <rectangle lower-left="(-a,0)" dimensions="(2*a,f(a))" stroke="black" />
+    <line endpoints="(C,pt)" dash="4 4" ><m>10\text{cm}</m></line>
+    <angle-marker points="((a,0),C,pt)" radius="50"><m>\theta</m></angle-marker>
+    <point at="point" p="(a,f(a))" alignment="e">
+      <m>(10\cos(\theta),10\sin(\theta))</m>
+    </point>
+    <point p="C"/>
+  </coordinates>
+</diagram>
+</prefigure>
