@@ -52,10 +52,10 @@
                                         In another cell in Desmos, type
                                 </p>
                                 <p>
-                                        <c>h_c(x) = a_c cos (k_c (x_1-x_c))+m_c</c>
+                                        <c>h_c(x) = a_c cos (k_c (x -x_c))+m_c</c>.
                                 </p>
                                 <p>
-                                        This is the <term>regression function</term>.
+                                                Note that we used <m>x</m> here instead of <m>x_1</m>! This is the <term>regression function</term>.
                                 </p>
                         </li>
                         </ol>

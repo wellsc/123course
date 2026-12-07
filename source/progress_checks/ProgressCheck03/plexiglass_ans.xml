@@ -9,6 +9,7 @@
   <definition>R=(2,0)</definition>
   <definition>t0=(2,2*tan(a1))</definition>
   <definition>t1=(2,0)</definition>
+  <definition>t2=(2,2*tan(a0))</definition>
   <definition>s=(1,0)</definition>
   <coordinates bbox="(-6,-6,6,6)">
       <line endpoints="(L,L+(0,1))" infinite="yes" />
@@ -18,7 +19,9 @@
 
       <vector v="6*(1,tan(a0))" tail="-6*(1,tan(a0))" thickness="2" head-location="0.7"/>
       <line endpoints="(L,(2,2*tan(a1)))" />
+      <line endpoints="(L,(2,2*tan(a0)))" dash="4 4" infinite="yes" />
       <line endpoints="((2,2*tan(a1)),(2,2*tan(a1))+(1,0))" infinite="yes" dash="4 4" />
+      <line endpoints="(t2,t2+s)" infinite="yes" dash="4 4" />
       <vector v="4*(1,tan(a0))" tail="(2,2*tan(a1))" thickness="2"/>
       <angle-marker points="((-1,0),L,(-cos(a0),-sin(a0)))" radius="75"><m>20^{\circ}</m></angle-marker>
       <angle-marker 
@@ -27,6 +30,7 @@
             <m>\theta</m>
       </angle-marker>
       <line endpoints="(t0+s,t1+s)" arrows="2" rotate="90" offset="(5,10)" ><m>x</m></line>
+      <line endpoints="(t2+2*s,t1+2*s)" arrows="2" rotate="90" offset="(5,10)" ><m>y</m></line>
       <point p="-6*(1,tan(a0))" alignment="se">object</point>
       <point p="4*(1,tan(a0))+(2,2*tan(a1))" alignment="nw">observer</point>
       

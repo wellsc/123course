@@ -109,7 +109,7 @@
                 </statement>
                 <answer>
                         <p>
-                                        Let <m>\theta</m> be the angle of refraction where the light enters the plexiglass, and let <m>x</m> be the (vertical) distance the image of the object is displaced from the object, as shown below.
+                                Let <m>\theta</m> be the angle of refraction where the light enters the plexiglass, let <m>x</m> be the (vertical) distance above the lower normal line where the light exits, and let <m>y</m> be the vertical distance above the lower normal line where the light would exit if it were not refracted, as shown below.
                         </p>
                         <image width="25%">
                                         <description>
@@ -120,7 +120,7 @@
                                         <xi:include href="./plexiglass_ans.xml" />
                         </image>
                         <p>
-                                Then <m>x=2\tan(\theta)\approx 0.4043110588</m>in.
+                                        Then <m>x=2\text{in.}\tan(\theta)</m>, and <m>y=2\text{in.}\tan(20^{\circ})</m>, so the vertical displacement is <m>2\text{in.}\tan(20^{\circ})-2\text{in.}\tan(\theta)\approx 0.2782354521\text{in}</m>.
                         </p>
                 </answer>
         </exercise>
