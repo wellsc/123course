@@ -51,7 +51,9 @@
   </g>
   <path stroke="black" stroke-width="2" fill="none" marker-mid="url(#prefig_plexiglass_ans-arrow-head-mid-2_None_24_60-black)" d="M 15.0 424.2 L 225.0 347.8 L 315.0 315.0" id="prefig_plexiglass_ans-__path-0"/>
   <line id="prefig_plexiglass_ans-__line-4" x1="315.0" y1="315.0" x2="415.0" y2="292.5" stroke="black" stroke-width="2" fill="none"/>
-  <line id="prefig_plexiglass_ans-__line-5" x1="15.0" y1="292.5" x2="615.0" y2="292.5" stroke="black" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <line id="prefig_plexiglass_ans-__line-5" x1="15.0" y1="424.2" x2="615.0" y2="205.8" stroke="black" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <line id="prefig_plexiglass_ans-__line-6" x1="15.0" y1="292.5" x2="615.0" y2="292.5" stroke="black" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <line id="prefig_plexiglass_ans-__line-7" x1="15.0" y1="278.6" x2="615.0" y2="278.6" stroke="black" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
   <path stroke="black" stroke-width="2" fill="none" marker-end="url(#prefig_plexiglass_ans-arrow-head-end-2_None_24_60-black)" d="M 415.0 292.5 L 612.7 220.6" id="prefig_plexiglass_ans-__path-1"/>
   <g id="prefig_plexiglass_ans-__g-0">
     <g id="prefig_plexiglass_ans-__label-1" transform="translate(237.1,328.0) translate(-26.0,-6.6)">
@@ -101,7 +103,7 @@
     </g>
     <path stroke="black" stroke-width="2" fill="none" d="M 383.3 299.7 L 383.3 299.8 L 383.4 300.0 L 383.4 300.1 L 383.4 300.3 L 383.5 300.4 L 383.5 300.6 L 383.5 300.7 L 383.6 300.9 L 383.6 301.0 L 383.6 301.2 L 383.6 301.3 L 383.7 301.5 L 383.7 301.6 L 383.7 301.8 L 383.8 301.9 L 383.8 302.1 L 383.8 302.2 L 383.9 302.4 L 383.9 302.5 L 383.9 302.7 L 383.9 302.8 L 384.0 303.0 L 384.0 303.1 L 384.0 303.3 L 384.0 303.4 L 384.1 303.6 L 384.1 303.8 L 384.1 303.9 L 384.1 304.1 L 384.2 304.2 L 384.2 304.4 L 384.2 304.5 L 384.2 304.7 L 384.3 304.8 L 384.3 305.0 L 384.3 305.1 L 384.3 305.3 L 384.3 305.4 L 384.4 305.6 L 384.4 305.7 L 384.4 305.9 L 384.4 306.1 L 384.4 306.2 L 384.5 306.4 L 384.5 306.5 L 384.5 306.7 L 384.5 306.8 L 384.5 307.0 L 384.6 307.1 L 384.6 307.3 L 384.6 307.4 L 384.6 307.6 L 384.6 307.7 L 384.6 307.9 L 384.7 308.0 L 384.7 308.2 L 384.7 308.4 L 384.7 308.5 L 384.7 308.7 L 384.7 308.8 L 384.7 309.0 L 384.8 309.1 L 384.8 309.3 L 384.8 309.4 L 384.8 309.6 L 384.8 309.7 L 384.8 309.9 L 384.8 310.1 L 384.8 310.2 L 384.8 310.4 L 384.9 310.5 L 384.9 310.7 L 384.9 310.8 L 384.9 311.0 L 384.9 311.1 L 384.9 311.3 L 384.9 311.4 L 384.9 311.6 L 384.9 311.8 L 384.9 311.9 L 384.9 312.1 L 384.9 312.2 L 385.0 312.4 L 385.0 312.5 L 385.0 312.7 L 385.0 312.8 L 385.0 313.0 L 385.0 313.1 L 385.0 313.3 L 385.0 313.5 L 385.0 313.6 L 385.0 313.8 L 385.0 313.9 L 385.0 314.1 L 385.0 314.2 L 385.0 314.4 L 385.0 314.5 L 385.0 314.7 L 385.0 314.8 L 385.0 315.0"/>
   </g>
-  <g id="prefig_plexiglass_ans-__line-6">
+  <g id="prefig_plexiglass_ans-__line-8">
     <g transform="translate(465.0,292.5) rotate(90.0)">
       <g id="prefig_plexiglass_ans-__label-3" transform="translate(16.2,-14.0) rotate(-90.0) translate(-5.2,-8.2)">
         <g id="prefig_plexiglass_ans-__g-7">
@@ -122,17 +124,38 @@
     </g>
     <line x1="465.0" y1="294.9" x2="465.0" y2="312.6" stroke="black" stroke-width="2" fill="none" marker-end="url(#prefig_plexiglass_ans-arrow-head-end-2_None_24_60-black)" marker-start="url(#prefig_plexiglass_ans-arrow-head-end-2_None_24_60-black)"/>
   </g>
+  <g id="prefig_plexiglass_ans-__line-9">
+    <g transform="translate(515.0,278.6) rotate(90.0)">
+      <g id="prefig_plexiglass_ans-__label-4" transform="translate(23.2,-14.0) rotate(-90.0) translate(-4.4,-11.7)">
+        <g id="prefig_plexiglass_ans-__g-8">
+          <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+            <defs>
+              <path id="prefig_plexiglass_ans-MJX-6-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+            </defs>
+            <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+              <g data-mml-node="math">
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="y">
+                  <use data-c="1D466" xlink:href="#prefig_plexiglass_ans-MJX-6-TEX-I-1D466"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </g>
+      </g>
+    </g>
+    <line x1="515.0" y1="281.0" x2="515.0" y2="312.6" stroke="black" stroke-width="2" fill="none" marker-end="url(#prefig_plexiglass_ans-arrow-head-end-2_None_24_60-black)" marker-start="url(#prefig_plexiglass_ans-arrow-head-end-2_None_24_60-black)"/>
+  </g>
   <g id="prefig_plexiglass_ans-__g-2">
-    <g id="prefig_plexiglass_ans-__label-4" transform="translate(20.0,429.2) translate(0.0,-0.0)">
-      <g id="prefig_plexiglass_ans-__g-8">
+    <g id="prefig_plexiglass_ans-__label-5" transform="translate(20.0,429.2) translate(0.0,-0.0)">
+      <g id="prefig_plexiglass_ans-__g-9">
         <text font-family="sans-serif" font-size="14" x="0.0" y="10.6">object</text>
       </g>
     </g>
     <circle cx="15.0" cy="424.2" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="prefig_plexiglass_ans-__g-3">
-    <g id="prefig_plexiglass_ans-__label-5" transform="translate(610.0,214.7) translate(-59.3,-10.8)">
-      <g id="prefig_plexiglass_ans-__g-9">
+    <g id="prefig_plexiglass_ans-__label-6" transform="translate(610.0,214.7) translate(-59.3,-10.8)">
+      <g id="prefig_plexiglass_ans-__g-10">
         <text font-family="sans-serif" font-size="14" x="0.0" y="10.6">observer</text>
       </g>
     </g>
